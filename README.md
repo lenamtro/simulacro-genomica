@@ -1,5 +1,6 @@
 # simulacro-genomica
 
+ analisis-datos
 ## Licencia
 
 Copyright 2026 Elena Montero Solis
@@ -17,3 +18,6 @@ Copyright 2026 Elena Montero Solis
    limitations under the License.
 
    Estado del proyecto: Rama de análisis completada.
+
+Estado del proyecto: En desarrollo desde main.
+ main
