@@ -6,7 +6,7 @@ Elena Montero Solis
 ``` r
 plot(cars$speed, cars$dist,
      xlab = "Velocidad", ylab = "Distancia de frenado",
-     main = "Relación entre velocidad y distancia de frenado")
+     main = "Relación entre velocidad y distancia de frenadita")
 ```
 
 <img src="index_files/figure-gfm/Grafica1-1.png" alt="" style="display: block; margin: auto;" />
