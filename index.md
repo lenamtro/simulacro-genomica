@@ -3,19 +3,9 @@ index
 Elena Montero Solis
 2026-12-08
 
-``` r
-plot(cars$speed, cars$dist,
-     xlab = "Velocidad", ylab = "Distancia de frenado",
-     main = "Relación entre velocidad y distancia de frenadita")
-```
-
 <img src="index_files/figure-gfm/Grafica1-1.png" alt="" style="display: block; margin: auto;" />
 **A mayor velocidad, mayor es la distancia de frenado lokito miooooo,
 keep calm and be a cupcake de fresa**
-
-``` r
-plot(pressure)
-```
 
 ![](index_files/figure-gfm/Grafica2-1.png)<!-- -->
 

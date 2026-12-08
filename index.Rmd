@@ -12,14 +12,14 @@ knitr::opts_chunk$set(echo = TRUE)
 ```
 
 
-```{r Grafica1, fig.align='center', echo=TRUE, warning=FALSE}
+```{r Grafica1, fig.align='center', echo=FALSE, warning=FALSE}
 plot(cars$speed, cars$dist,
      xlab = "Velocidad", ylab = "Distancia de frenado",
      main = "Relación entre velocidad y distancia de frenadita")
 ```
 **A mayor velocidad, mayor es la distancia de frenado lokito miooooo, keep calm and be a cupcake de fresa**
 
-```{r Grafica2}
+```{r Grafica2, echo=FALSE}
 plot(pressure)
 ```
 
